@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy New Year ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  color: white;
+  text-align: center;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 30px 20px;
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy New Year ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  color: white;
+  text-align: center;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+h1 {
+  font-size: 2.6em;
+}
+
+/* PASSWORD SCREEN */
+#lockScreen {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+input {
+  padding: 12px;
+  border-radius: 25px;
+  border: none;
+  font-size: 1em;
+  text-align: center;
+  margin-top: 10px;
+}
+
+button {
+  margin-top: 15px;
+  padding: 12px 30px;
+  font-size: 1.1em;
+  border-radius: 30px;
+  border: none;
+  background: #ff3366;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff0033;
+}
+
+/* HEART BEAT */
+.heart {
+  font-size: 70px;
+  animation: heartbeat 1.2s infinite;
+  display: none;
+}
+
+@keyframes heartbeat {
+  0% { transform: scale(1); }
+  25% { transform: scale(1.2); }
+  40% { transform: scale(1); }
+  60% { transform: scale(1.3); }
+  100% { transform: scale(1); }
+}
+
+/* CONTENT */
+#content {
+  display: none;
+}
+
+.message {
+  background: rgba(255,255,255,0.15);
+  padding: 25px;
+  border-radius: 20px;
+  text-align: left;
+  line-height: 1.7;
+  white-space: pre-line;
+  margin-top: 25px;
+}
+
+/* PHOTOS */
+.photos img {
+  width: 100%;
+  max-width: 260px;
+  border-radius: 20px;
+  margin: 10px;
+}
+
+footer {
+  margin: 40px 0;
+  font-size: 0.9em;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🔒 PASSWORD SCREEN -->
+<div id="lockScreen">
+  <h1>🔐 One ummaa for the key 💋</h1>
+  <input type="password" id="password" placeholder="Enter password">
+  <button onclick="unlock()">Unlock ❤️</button>
+</div>
+
+<!-- 🎵 MUSIC -->
+<audio id="bgMusic" loop>
+  <source src="eh-tu-ne-kya-kiya.mp3" type="audio/mpeg">
+</audio>
+
+<!-- 💖 MAIN CONTENT -->
+<div class="container" id="content">
+  <h1>🎆 Happy New Year My Love ❤️ 🎆</h1>
+
+  <div class="heart" id="heart">❤️</div>
+
+  <!-- 📸 PHOTOS -->
+  <div class="photos">
+    <img src="IMG_20251231_121132_965.jpg">
+    <img src="IMG_20251231_120800_173.jpg">
+    <img src="IMG_20251231_120753_349.jpg">
+  </div>
+
+  <button onclick="showLove()">Open My Heart 💕</button>
+
+  <div class="message" id="msg">
+Every day feels brighter because of you.
+Your kindness and smile mean more than words.
+This is just a small surprise to remind you how special you are 🌷”
+Tu nahi hoti toh mere life acha nahi hota gandi aadat sba laag jati . Jabse tu aayi tbah see dukh kum lagta hai Khushi zsdya  mil rhai hai
+Mein bhut thirsty hu tere sath rahna chata hu har time baate akrna chata hu tujhe hug karna chata hu lambe baare karana chata hu tere mu se gaali suna chata hu teri khushiya dkrhne chata hu aur tu meri life mein honi chaiye hamehsaa.
+Tu ne mujhe sikhya hai kya shai hai kya galt
+Jese ki gussa nahi karna chaiye lekin vo baat aalg hai abhi nahi sikha 🙏😂 sikhne bhi nahi wlaa
+Tu ne repsect karna sikhya bade logo ko fir bhi mein nahi sikha 😂😂
+Time to time sone ko bolti hai ache ke liye vo bhi folllow nahi kiyaa 😂😂
+Lekinn pyar karna mein ne follow Kiya hai aayenge bhi karunga because tujhe jab dkehte hu  mujhe vo suraj dikhta hai jisse ne mere jese chand ko ek nayi roshni di hai ek brightness jo postivity de rhai hai ayenge bhi deti raha.
+Meinn bhutt pyar karta hu tujheeeee
+Loveeee youuuuuuuuuuu 💕💕💕💕💕💋💋💋💋💋 aur yaad se marne se phele ek ummama de dene 💋😂😂😂 umamamamamamamam trishuuuu meri gadhi meri jaan meri love meri onlyyy jaann you and awlays be you
+Yourr the absolute paragon and idiosyncratic ...
+Myyyuyy loveeeee umamamamama
+
+Loveee youu
+Stay awlays happyyy with me and without mere💋💋💕💕🤭🤭🤭🤭
+  </div>
+
+  <footer>
+    Made with ❤️ just for you
+  </footer>
+</div>
+
+<script>
+function unlock() {
+  const pass = document.getElementById("password").value;
+  if (pass === "SohanTrisha10feb2035") {
+    document.getElementById("lockScreen").style.display = "none";
+    document.getElementById("content").style.display = "block";
+  } else {
+    alert("Wrong password 😜");
+  }
+}
+
+function showLove() {
+  document.getElementById("msg").style.display = "block";
+  document.getElementById("heart").style.display = "block";
+  document.getElementById("bgMusic").play();
+}
+</script>
+
+</body>
+</html>
+
+h1 {
+  font-size: 2.6em;
+}
+
+/* PASSWORD SCREEN */
+#lockScreen {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+input {
+  padding: 12px;
+  border-radius: 25px;
+  border: none;
+  font-size: 1em;
+  text-align: center;
+  margin-top: 10px;
+}
+
+button {
+  margin-top: 15px;
+  padding: 12px 30px;
+  font-size: 1.1em;
+  border-radius: 30px;
+  border: none;
+  background: #ff3366;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff0033;
+}
+
+/* HEART BEAT */
+.heart {
+  font-size: 70px;
+  animation: heartbeat 1.2s infinite;
+  display: none;
+}
+
+@keyframes heartbeat {
+  0% { transform: scale(1); }
+  25% { transform: scale(1.2); }
+  40% { transform: scale(1); }
+  60% { transform: scale(1.3); }
+  100% { transform: scale(1); }
+}
+
+/* CONTENT */
+#content {
+  display: none;
+}
+
+.message {
+  background: rgba(255,255,255,0.15);
+  padding: 25px;
+  border-radius: 20px;
+  text-align: left;
+  line-height: 1.7;
+  white-space: pre-line;
+  margin-top: 25px;
+}
+
+/* PHOTOS */
+.photos img {
+  width: 100%;
+  max-width: 260px;
+  border-radius: 20px;
+  margin: 10px;
+}
+
+footer {
+  margin: 40px 0;
+  font-size: 0.9em;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🔒 PASSWORD SCREEN -->
+<div id="lockScreen">
+  <h1>🔐 One ummaa for the key 💋</h1>
+  <input type="password" id="password" placeholder="Enter password">
+  <button onclick="unlock()">Unlock ❤️</button>
+</div>
+
+<!-- 🎵 MUSIC -->
+<audio id="bgMusic" loop>
+  <source src="eh-tu-ne-kya-kiya.mp3" type="audio/mpeg">
+</audio>
+
+<!-- 💖 MAIN CONTENT -->
+<div class="container" id="content">
+  <h1>🎆 Happy New Year My Love ❤️ 🎆</h1>
+
+  <div class="heart" id="heart">❤️</div>
+
+  <!-- 📸 PHOTOS -->
+  <div class="photos">
+    <img src="IMG_20251231_121132_965.jpg">
+    <img src="IMG_20251231_120800_173.jpg">
+    <img src="IMG_20251231_120753_349.jpg">
+  </div>
+
+  <button onclick="showLove()">Open My Heart 💕</button>
+
+  <div class="message" id="msg">
+Every day feels brighter because of you.
+Your kindness and smile mean more than words.
+This is just a small surprise to remind you how special you are 🌷”
+Tu nahi hoti toh mere life acha nahi hota gandi aadat sba laag jati . Jabse tu aayi tbah see dukh kum lagta hai Khushi zsdya  mil rhai hai
+Mein bhut thirsty hu tere sath rahna chata hu har time baate akrna chata hu tujhe hug karna chata hu lambe baare karana chata hu tere mu se gaali suna chata hu teri khushiya dkrhne chata hu aur tu meri life mein honi chaiye hamehsaa.
+Tu ne mujhe sikhya hai kya shai hai kya galt
+Jese ki gussa nahi karna chaiye lekin vo baat aalg hai abhi nahi sikha 🙏😂 sikhne bhi nahi wlaa
+Tu ne repsect karna sikhya bade logo ko fir bhi mein nahi sikha 😂😂
+Time to time sone ko bolti hai ache ke liye vo bhi folllow nahi kiyaa 😂😂
+Lekinn pyar karna mein ne follow Kiya hai aayenge bhi karunga because tujhe jab dkehte hu  mujhe vo suraj dikhta hai jisse ne mere jese chand ko ek nayi roshni di hai ek brightness jo postivity de rhai hai ayenge bhi deti raha.
+Meinn bhutt pyar karta hu tujheeeee
+Loveeee youuuuuuuuuuu 💕💕💕💕💕💋💋💋💋💋 aur yaad se marne se phele ek ummama de dene 💋😂😂😂 umamamamamamamam trishuuuu meri gadhi meri jaan meri love meri onlyyy jaann you and awlays be you
+Yourr the absolute paragon and idiosyncratic ...
+Myyyuyy loveeeee umamamamama
+
+Loveee youu
+Stay awlays happyyy with me and without mere💋💋💕💕🤭🤭🤭🤭
+  </div>
+
+  <footer>
+    Made with ❤️ just for you
+  </footer>
+</div>
+
+<script>
+function unlock() {
+  const pass = document.getElementById("password").value;
+  if (pass === "SohanTrisha10feb2035") {
+    document.getElementById("lockScreen").style.display = "none";
+    document.getElementById("content").style.display = "block";
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy New Year ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  color: white;
+  text-align: center;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+h1 {
+  font-size: 2.6em;
+}
+
+/* PASSWORD SCREEN */
+#lockScreen {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+input {
+  padding: 12px;
+  border-radius: 25px;
+  border: none;
+  font-size: 1em;
+  text-align: center;
+  margin-top: 10px;
+}
+
+button {
+  margin-top: 15px;
+  padding: 12px 30px;
+  font-size: 1.1em;
+  border-radius: 30px;
+  border: none;
+  background: #ff3366;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff0033;
+}
+
+/* HEART BEAT */
+.heart {
+  font-size: 70px;
+  animation: heartbeat 1.2s infinite;
+  display: none;
+}
+
+@keyframes heartbeat {
+  0% { transform: scale(1); }
+  25% { transform: scale(1.2); }
+  40% { transform: scale(1); }
+  60% { transform: scale(1.3); }
+  100% { transform: scale(1); }
+}
+
+/* CONTENT */
+#content {
+  display: none;
+}
+
+.message {
+  background: rgba(255,255,255,0.15);
+  padding: 25px;
+  border-radius: 20px;
+  text-align: left;
+  line-height: 1.7;
+  white-space: pre-line;
+  margin-top: 25px;
+}
+
+/* PHOTOS */
+.photos img {
+  width: 100%;
+  max-width: 260px;
+  border-radius: 20px;
+  margin: 10px;
+}
+
+footer {
+  margin: 40px 0;
+  font-size: 0.9em;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🔒 PASSWORD SCREEN -->
+<div id="lockScreen">
+  <h1>🔐 One ummaa for the key 💋</h1>
+  <input type="password" id="password" placeholder="Enter password">
+  <button onclick="unlock()">Unlock ❤️</button>
+</div>
+
+<!-- 🎵 MUSIC -->
+<audio id="bgMusic" loop>
+  <source src="eh-tu-ne-kya-kiya.mp3" type="audio/mpeg">
+</audio>
+
+<!-- 💖 MAIN CONTENT -->
+<div class="container" id="content">
+  <h1>🎆 Happy New Year My Love ❤️ 🎆</h1>
+
+  <div class="heart" id="heart">❤️</div>
+
+  <!-- 📸 PHOTOS -->
+  <div class="photos">
+    <img src="IMG_20251231_121132_965.jpg">
+    <img src="IMG_20251231_120800_173.jpg">
+    <img src="IMG_20251231_120753_349.jpg">
+  </div>
+
+  <button onclick="showLove()">Open My Heart 💕</button>
+
+  <div class="message" id="msg">
+Every day feels brighter because of you.
+Your kindness and smile mean more than words.
+This is just a small surprise to remind you how special you are 🌷”
+Tu nahi hoti toh mere life acha nahi hota gandi aadat sba laag jati . Jabse tu aayi tbah see dukh kum lagta hai Khushi zsdya  mil rhai hai
+Mein bhut thirsty hu tere sath rahna chata hu har time baate akrna chata hu tujhe hug karna chata hu lambe baare karana chata hu tere mu se gaali suna chata hu teri khushiya dkrhne chata hu aur tu meri life mein honi chaiye hamehsaa.
+Tu ne mujhe sikhya hai kya shai hai kya galt
+Jese ki gussa nahi karna chaiye lekin vo baat aalg hai abhi nahi sikha 🙏😂 sikhne bhi nahi wlaa
+Tu ne repsect karna sikhya bade logo ko fir bhi mein nahi sikha 😂😂
+Time to time sone ko bolti hai ache ke liye vo bhi folllow nahi kiyaa 😂😂
+Lekinn pyar karna mein ne follow Kiya hai aayenge bhi karunga because tujhe jab dkehte hu  mujhe vo suraj dikhta hai jisse ne mere jese chand ko ek nayi roshni di hai ek brightness jo postivity de rhai hai ayenge bhi deti raha.
+Meinn bhutt pyar karta hu tujheeeee
+Loveeee youuuuuuuuuuu 💕💕💕💕💕💋💋💋💋💋 aur yaad se marne se phele ek ummama de dene 💋😂😂😂 umamamamamamamam trishuuuu meri gadhi meri jaan meri love meri onlyyy jaann you and awlays be you
+Yourr the absolute paragon and idiosyncratic ...
+Myyyuyy loveeeee umamamamama
+
+Loveee youu
+Stay awlays happyyy with me and without mere💋💋💕💕🤭🤭🤭🤭
+  </div>
+
+  <footer>
+    Made with ❤️ just for you
+  </footer>
+</div>
+
+<script>
+function unlock() {
+  const pass = document.getElementById("password").value;
+  if (pass === "SohanTrisha10feb2035") {
+    document.getElementById("lockScreen").style.display = "none";
+    document.getElementById("content").style.display = "block";
+  } else {
+    alert("Wrong password 😜");
+  }
+}
+
+function showLove() {
+  document.getElementById("msg").style.display = "block";
+  document.getElementById("heart").style.display = "block";
+  document.getElementById("bgMusic").play();
+}
+</script>
+
+</body>
+</html>
+  } else {
+    alert("Wrong password 😜");
+  }
+}
+
+function showLove() {
+  document.getElementById("msg").style.display = "block";
+  document.getElementById("heart").style.display = "block";
+  document.getElementById("bgMusic").play();
+}
+</script>
+
+</body>
+</html>
